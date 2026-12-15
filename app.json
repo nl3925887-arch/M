@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Cloud Phone",
+    "slug": "cloudphone",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "cloudphone",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.owner.cloudphone",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.owner.cloudphone",
+      "permissions": [],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#3B6FE0",
+          "image": "./assets/images/icon.png",
+          "imageWidth": 120
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
